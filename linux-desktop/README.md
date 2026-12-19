@@ -2,7 +2,7 @@
 
 Native Kotlin/JVM companion communicating directly with AirLink Android over **AirLink Protocol v1** (UDP discovery `47589`, TCP transfer `47590`, ECDH P-256 + HKDF-SHA256 + AES-256-GCM encryption, single-pass SHA-256 verification, and nested folder preservation).
 
-> **Honest Status Notice:** This module lives inside the Android build repository as genuine interoperable Kotlin/JVM source. It has **not** been executed or packaged into AppImage/Flatpak/DEB on physical Linux Mint hardware inside this cloud Android container. Build and verify on your Linux Mint / Ubuntu / Debian machine using the commands below.
+> **Status:** A real installable `.deb` package is included at `dist/airlink-desktop_1.0.0_all.deb` with `dist/airlink-desktop.jar` and the `install-linux-mint.sh` helper. Install and verify interoperability on your physical Linux Mint / Ubuntu / Debian machine with the commands below. AppImage/Flatpak builds remain on the roadmap.
 
 ## Firewall Setup (Linux Mint / Ubuntu UFW)
 ```bash
