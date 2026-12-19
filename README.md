@@ -28,6 +28,21 @@ Commercial file-sharing apps need accounts, cloud servers, or an internet connec
 
 ---
 
+## How it works
+
+```mermaid
+flowchart LR
+  A[Android device] -->|Wi-Fi Direct / LAN / BLE / Bluetooth| B[Encrypted AirLink v1 session]
+  L[Linux desktop .deb] -->|UDP 47589 discovery · TCP 47590 transfer| B
+  B --> C[ECDH P-256 → HKDF-SHA256 → AES-256-GCM]
+  C --> D[Streaming SHA-256 verification]
+  D --> E[Files & folders in ~/Downloads/AirLink]
+  A -->|Invite & Install Fast| F[Wi-Fi QR or Android Share Sheet]
+  F --> G[Friend installs APK offline]
+```
+
+---
+
 ## Downloads
 
 | Platform | Download | How to install |
