@@ -124,8 +124,9 @@ Incoming files land in `Downloads/AirLink/`. See [`linux-desktop/README.md`](lin
 ### Android APK
 
 ```bash
-./gradlew :app:assembleDebug      # app/build/outputs/apk/debug/app-debug.apk
-./gradlew :app:assembleRelease    # requires keystore (see app/build.gradle.kts)
+bash scripts/generate-debug-keystore.sh   # one-time local debug signing setup
+./gradlew :app:assembleDebug              # app/build/outputs/apk/debug/app-debug.apk
+./gradlew :app:assembleRelease            # requires your upload keystore (see app/build.gradle.kts)
 ```
 
 ### Linux `.deb`
