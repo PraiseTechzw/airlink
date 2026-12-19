@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=AirLink
+Comment=Fast, offline encrypted wireless file & folder sharing
+Exec=java -jar /opt/airlink/airlink-desktop.jar
+Icon=network-wireless
+Terminal=true
+Type=Application
+Categories=Network;FileTransfer;Utility;
+Keywords=airdrop;share;wireless;android;transfer;

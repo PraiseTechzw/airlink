@@ -1,0 +1,6 @@
+{
+  "name": "AirLink",
+  "description": "Universal offline-capable nearby peer-to-peer file sharing over Wi-Fi Direct, BLE, Local Network, Bluetooth RFCOMM, and authenticated Web Share.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
