@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/assets/aistudio/image_81f71a97.png" alt="AirLink" width="120" height="120" />
+<div aria-label="AirLink logo" role="img" style="font-size:64px;line-height:1">📡</div>
 
 # AirLink
 
@@ -103,7 +103,7 @@ Requires `kotlinc` (`sudo apt install default-jdk kotlin`) and `dpkg-deb`.
 
 - [AirLink Protocol v1](docs/protocol/PROTOCOL_V1.md) — framing, handshake, encryption, transfer flow, `.apks` format
 - [Linux desktop guide](linux-desktop/README.md)
-- [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md)
+- [Community guide](COMMUNITY.md) · [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md)
 - Research: [competitive analysis](docs/research/competitive-analysis.md), [feature gaps](docs/research/feature-gap-analysis.md), [Linux alternatives](docs/research/linux-alternatives.md), [ShareIt analysis](docs/research/shareit-analysis.md)
 - Quality: [audit](docs/quality/initial-audit.md), [bug-fix log](docs/quality/bug-fix-log.md)
 
